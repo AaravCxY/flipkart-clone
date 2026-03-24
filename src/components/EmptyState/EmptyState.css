@@ -1,0 +1,63 @@
+.es {
+  text-align: center;
+  padding: 60px 28px;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.es__icon {
+  font-size: 3.5rem;
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+/* When passing a react-icon component */
+.es__icon--react {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #f0f5ff;
+  color: #2874f0;
+  font-size: 2rem;
+}
+
+.es__title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 6px;
+}
+
+.es__subtitle {
+  font-size: 0.88rem;
+  color: #888;
+  margin-bottom: 24px;
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}
+
+.es__action {
+  display: inline-block;
+  background: #2874f0;
+  color: #fff;
+  padding: 12px 36px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.es__action:hover {
+  background: #1a5dc8;
+  transform: translateY(-1px);
+}

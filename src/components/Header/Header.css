@@ -1,0 +1,335 @@
+/* ═══════════════════════════════════════════
+   HEADER — Sticky Flipkart Blue
+   ═══════════════════════════════════════════ */
+.header {
+  background: #2874f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header__container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 20px;
+}
+
+/* ── Logo ── */
+.header__logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.header__logo-text {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.5px;
+  font-style: italic;
+}
+
+.header__logo-tagline {
+  font-size: 0.65rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  align-self: flex-end;
+  margin-top: -2px;
+}
+
+.header__logo-plus {
+  color: #ffe500;
+  font-weight: 600;
+}
+
+.header__plus-icon {
+  width: 10px;
+  height: 10px;
+}
+
+/* ── Search Wrapper ── */
+.header__search-wrap {
+  flex: 1;
+  max-width: 560px;
+}
+
+.header__search-wrap .sb__submit {
+  background: transparent;
+  color: #2874f0;
+}
+
+.header__search-wrap .sb__submit:hover {
+  background: #f0f0f0;
+}
+
+/* ── Login Button ── */
+.header__login-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  color: #2874f0;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s, box-shadow 0.2s;
+  flex-shrink: 0;
+}
+
+.header__login-btn:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* ── Nav ── */
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.header__nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.header__nav-link:hover {
+  opacity: 0.85;
+}
+
+.header__nav-link--icon {
+  font-size: 1.2rem;
+}
+
+/* ── Badge ── */
+.header__badge {
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background: #ff6161;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  border: 2px solid #2874f0;
+}
+
+.header__nav-label {
+  font-size: 0.85rem;
+}
+
+/* ── Mobile Actions (cart icon + hamburger) ── */
+.header__mobile-actions {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.header__mobile-cart {
+  position: relative;
+  color: #fff;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.header__badge--mobile {
+  top: -6px;
+  right: -10px;
+  font-size: 0.55rem;
+  min-width: 16px;
+  height: 16px;
+}
+
+.header__mobile-toggle {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* ── Mobile Overlay ── */
+.header__mobile-overlay {
+  display: none;
+}
+
+/* ── Mobile Menu (Slide-in Drawer) ── */
+.header__mobile-menu {
+  display: none;
+}
+
+/* ═══════════════════════════════════════════
+   RESPONSIVE — max 768px
+   ═══════════════════════════════════════════ */
+@media (max-width: 768px) {
+  .header__search-wrap {
+    display: none;
+  }
+  .header__nav {
+    display: none;
+  }
+  .header__mobile-actions {
+    display: flex;
+  }
+
+  /* ── Overlay ── */
+  .header__mobile-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1099;
+  }
+
+  /* ── Drawer ── */
+  .header__mobile-menu {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 280px;
+    max-width: 85vw;
+    height: 100vh;
+    height: 100dvh;
+    background: #fff;
+    z-index: 1100;
+    overflow-y: auto;
+  }
+
+  .header__mobile-menu-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 16px;
+    background: #2874f0;
+    color: #fff;
+  }
+
+  .header__mobile-avatar {
+    font-size: 2rem;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    padding: 8px;
+    flex-shrink: 0;
+  }
+
+  .header__mobile-greeting {
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 2px;
+  }
+
+  .header__mobile-login-link {
+    background: none;
+    border: none;
+    color: #ffe500;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    text-align: left;
+  }
+
+  .header__mobile-close {
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.3rem;
+    cursor: pointer;
+    display: flex;
+  }
+
+  .header__mobile-search-wrap {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .header__mobile-nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .header__mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 14px 16px;
+    border-bottom: 1px solid #f5f5f5;
+    transition: background 0.15s;
+  }
+
+  .header__mobile-link:hover {
+    background: #f8f8f8;
+  }
+
+  .header__mobile-badge {
+    background: #ff6161;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 11px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+  }
+
+  .header__mobile-login-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #2874f0;
+    color: #fff;
+    border: none;
+    padding: 14px 16px;
+    margin: 16px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .header__mobile-login-btn:hover {
+    background: #1a5dc8;
+  }
+}
